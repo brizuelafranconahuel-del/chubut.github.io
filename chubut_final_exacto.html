@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Descubrí Chubut — Guía Completa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--green1:#0b8a52;--green2:#66c28a;--card:#ffffff;--muted:#2e4f46}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Poppins',system-ui,Arial;background:linear-gradient(180deg,var(--green2) 0%, #e8fbef 40%, #ffffff 100%);color:var(--muted);-webkit-font-smoothing:antialiased}
+    nav{position:sticky;top:0;background:rgba(3,46,38,0.95);z-index:120;display:flex;gap:12px;justify-content:center;padding:10px 12px}
+    nav a{color:#fff;text-decoration:none;padding:8px 12px;border-radius:10px;font-weight:600}
+    nav a:hover{background:rgba(255,255,255,0.06)}
+    header{padding:70px 20px;text-align:center;background-image:linear-gradient(180deg,rgba(5,60,40,0.45),rgba(5,60,40,0.12)),url('https://upload.wikimedia.org/wikipedia/commons/f/f3/Peninsula_Valdes_Aerea.jpg');background-size:cover;background-position:center;color:white}
+    header h1{font-family:'Merriweather',serif;font-size:3rem;margin-bottom:6px}
+    header p{max-width:900px;margin:0 auto;font-size:1.05rem}
+    .container{max-width:1200px;margin:34px auto;padding:0 18px}
+    .card{background:var(--card);padding:26px;border-radius:14px;box-shadow:0 12px 30px rgba(3,36,30,0.08);margin-bottom:26px}
+    h2{font-family:'Merriweather',serif;color:var(--green1);margin-top:0}
+    h3{color:var(--green1)}
+    .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+    .two-col{display:grid;grid-template-columns:2fr 1fr;gap:18px}
+    .galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+    img.responsive{width:100%;height:auto;border-radius:12px;display:block}
+    .mapa{width:100%;height:480px;border-radius:12px;border:0;overflow:hidden}
+    ul{padding-left:18px}
+    blockquote{border-left:4px solid var(--green1);padding-left:12px;color:#254b40;margin:12px 0}
+    .badge{display:inline-block;padding:6px 10px;background:linear-gradient(90deg,var(--green1),#2fa97a);color:white;border-radius:999px;font-weight:700}
+    footer{background:linear-gradient(90deg,#0b6b49,#064f37);color:white;text-align:center;padding:22px;margin-top:30px;border-top-left-radius:8px;border-top-right-radius:8px}
+    .food-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+    .small{font-size:0.95rem;color:#4f6b63}
+    @media(max-width:880px){.two-col{grid-template-columns:1fr}.mapa{height:320px}}
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#mapa">Mapa</a>
+    <a href="#fauna">Fauna</a>
+    <a href="#turismo">Turismo</a>
+    <a href="#cultura">Cultura</a>
+    <a href="#gastronomia">Gastronomía</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <header id="inicio">
+    <h1>Provincia del Chubut</h1>
+    <p class="small">Guía visual y detallada — mapas interactivos, fotos reales, gastronomía, cultura y todo lo necesario para conocer la joya patagónica.</p>
+  </header>
+
+  <main class="container">
+
+    <section class="card" id="mapa">
+      <h2>Mapa interactivo</h2>
+      <p>Podés mover y hacer zoom en el mapa para ubicar ciudades clave: Rawson, Comodoro Rivadavia, Trelew, Puerto Madryn, Esquel y zonas naturales como Península Valdés y Los Alerces.</p>
+      <iframe class="mapa" src="https://www.openstreetmap.org/export/embed.html?bbox=-71.5%2C-46.7%2C-64.5%2C-41.9&amp;layer=mapnik" title="Mapa de Chubut"></iframe>
+      <p class="small">Abrí en OpenStreetMap para capas y rutas. Sugerencia: alterná entre vista satelital y mapa para planificar rutas.</p>
+    </section>
+
+    <section class="card">
+      <h2>Galería de lugares y paisajes (5 imágenes)</h2>
+      <p>Imágenes reales representativas de Chubut: naturaleza, litoral y cordillera.</p>
+      <div class="galeria">
+        <figure>
+          <img class="responsive" src="https://statics.guiaturista.com.ar/2023/02/ccf63498942bd15d55c3b3d366cc4771.jpg" alt="Ballena franca austral - Puerto Pirámides">
+          <figcaption class="small">Ballena franca austral - Puerto Pirámides (Península Valdés)</figcaption>
+        </figure>
+
+        <figure>
+          <img class="responsive" src="https://www.patagonia-argentina.com/wp-content/uploads/2019/02/tombo-12-1920x1080.jpg" alt="Pingüinos - Punta Tombo">
+          <figcaption class="small">Pingüinos de Magallanes - Punta Tombo</figcaption>
+        </figure>
+
+        <figure>
+          <img class="responsive" src="https://riosdelplaneta.com/wp-content/uploads/2020/01/Lago-Puelo-1.jpg" alt="Lago Puelo">
+          <figcaption class="small">Lago Puelo - zona andina</figcaption>
+        </figure>
+
+        <figure>
+          <img class="responsive" src="https://www.turismochubut.com/wp-content/uploads/2025/05/Parque-Nacional-Los-Alerces-Chubut-5.jpeg" alt="Los Alerces">
+          <figcaption class="small">Parque Nacional Los Alerces - bosques milenarios</figcaption>
+        </figure>
+
+        <figure>
+          <img class="responsive" src="https://cdn.elpopular.mx/notas/opinion/2021/05/20/un-clasico-cordero-patagonico/acd1998c77efac0a8f31423371c93f6d.jpg" alt="Cordero patagónico">
+          <figcaption class="small">Cordero patagónico al asador - gastronomía típica</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="card two-col" id="fauna">
+      <div>
+        <h2>Fauna emblemática y observación</h2>
+        <p>La biodiversidad de Chubut es su mayor atractivo natural: desde grandes mamíferos marinos hasta aves y mamíferos de la estepa. Muchas de estas especies conforman circuitos de avistaje con guías autorizados.</p>
+
+        <h3>Ballena franca austral</h3>
+        <p>Temporada: junio–diciembre (máxima entre julio y octubre). Los ejemplares se acercan a la costa, lo que permite avistajes desde embarcación o incluso desde la costa en ciertos puntos.</p>
+
+        <h3>Pingüinos de Magallanes</h3>
+        <p>Punta Tombo concentra colonias enormes; la mejor época para visitarlos es entre septiembre y marzo. Las pasarelas permiten verlos sin perturbar la colonia.</p>
+
+        <h3>Orcas y lobos marinos</h3>
+        <p>Las orcas son famosas por su técnica de varamiento intencional en algunas playas de la península; los lobos y elefantes marinos son fáciles de observar durante todo el año.</p>
+
+        <h3>Fauna terrestre y aves</h3>
+        <p>En la estepa: guanacos y choiques; en la cordillera: cóndores, carpinteros y variedad de aves lacustres. El avistaje de aves (birdwatching) es una actividad en crecimiento.</p>
+
+        <blockquote>Consejo: para minimizar impacto, mantené distancia, seguí las indicaciones del guía y no uses drones cerca de colonias reproductivas.</blockquote>
+      </div>
+
+      <aside class="card" style="margin:0;align-self:start">
+        <h3>Tips rápidos</h3>
+        <ul>
+          <li>Llevá binoculares y cámara con zoom.</li>
+          <li>Ropa abrigada por capas y protección contra el viento.</li>
+          <li>Reservá excursiones con operadores certificados.</li>
+          <li>Evitá usar flash para fotos cercanas a fauna.</li>
+        </ul>
+        <div style="margin-top:12px">
+          <span class="badge">Mejor época</span>
+          <p class="small">Primavera (sep–nov) y comienzos del verano brindan clima agradable y alta actividad animal.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="card" id="turismo">
+      <h2>Lugares turísticos y actividades</h2>
+      <p>Chubut tiene una enorme diversidad de experiencias: ecoturismo, deportes de aventura, turismo cultural y gastronómico. Aquí tenés un listado ampliado con detalles y cómo llegar.</p>
+
+      <div class="grid-3">
+        <div>
+          <h3>Península Valdés</h3>
+          <p>Declarada Patrimonio UNESCO. Avistaje de ballenas, orcas, pingüinos y lobos marinos. Recomendado: Puerto Pirámides como base.</p>
+        </div>
+        <div>
+          <h3>Punta Tombo</h3>
+          <p>La mayor colonia continental de pingüinos de Magallanes. Caminatas por senderos señalizados y centro de interpretación.</p>
+        </div>
+        <div>
+          <h3>Puerto Madryn</h3>
+          <p>Centro turístico con servicios, buceo, snorkel con lobos marinos y excursiones náuticas.</p>
+        </div>
+        <div>
+          <h3>Trelew</h3>
+          <p>Base cultural y científica; Museo Paleontológico Egidio Feruglio (dinosaurios) y proximidad a Gaiman.</p>
+        </div>
+        <div>
+          <h3>Esquel y Los Alerces</h3>
+          <p>Acceso a lagos, pesca, trekking y La Trochita (tren histórico). Ideal para turismo de naturaleza y fotos panorámicas.</p>
+        </div>
+        <div>
+          <h3>Gaiman</h3>
+          <p>Pueblo con fuerte tradición galesa: casas de té, eventos culturales y ferias de artesanía.</p>
+        </div>
+      </div>
+
+      <h3 style="margin-top:14px">Actividades recomendadas</h3>
+      <ul>
+        <li>Paseos en barco para avistaje de fauna marina.</li>
+        <li>Senderismo en parques nacionales (seguir circuitos autorizados).</li>
+        <li>Visitas a estancias para experiencias de campo y gastronomía local.</li>
+        <li>Rutas panorámicas en 4x4 por la meseta para fotografía de paisaje.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="cultura">
+      <h2>Cultura: tradiciones, festividades y artesanías</h2>
+      <p>La cultura chubutense es el resultado del encuentro entre pueblos originarios y colonizaciones europeas, sobre todo galesa. Estas son algunas expresiones culturales destacadas:</p>
+
+      <h3>Herencia galesa</h3>
+      <p>Gaiman y Trelew conservan la tradición de las casas de té, el uso del té con tortas caseras y celebraciones culturales como el Eisteddfod (festival de música y literatura). La arquitectura de las casonas y la hospitalidad son rasgos distintivos.</p>
+
+      <h3>Pueblos originarios</h3>
+      <p>Los mapuche-tehuelche aportan tejidos, cerámica, narrativas orales y saberes vinculados a la tierra. En ferias y encuentros culturales se pueden adquirir piezas artesanales y conocer técnicas ancestrales.</p>
+
+      <h3>Festividades principales</h3>
+      <ul>
+        <li>Fiesta Provincial del Cordero (varias localidades): celebraciones de la tradición ganadera.</li>
+        <li>Festivales galeses: encuentros culturales con coros, poesía y música.</li>
+        <li>Feria de artesanos y encuentros de pesca deportiva en la costa.</li>
+      </ul>
+
+      <h3>Artesanías</h3>
+      <p>Destacan los tejidos de lana, ponchos, piezas en cuero y objetos decorativos inspirados en la fauna y paisajes patagónicos.</p>
+    </section>
+
+    <section class="card" id="gastronomia">
+      <h2>Gastronomía — fotos y platos típicos</h2>
+      <p>A continuación encontrarás imágenes reales y descripciones de las comidas más representativas de Chubut.</p>
+
+      <div class="food-grid">
+        <figure>
+          <img class="responsive" src="https://miviaje.com/wp-content/uploads/2019/03/asado-dordero.jpg" alt="Cordero patagónico">
+          <figcaption class="small"><b>Cordero patagónico al asador</b><br>Asado lentamente sobre leña, sabor único por la crianza en la estepa.</figcaption>
+        </figure>
+
+        <figure>
+          <img class="responsive" src="https://www.barilochense.com/suplementos/gourmet/fotos/66488.jpg" alt="Trucha patagónica">
+          <figcaption class="small"><b>Trucha patagónica</b><br>Pescada en ríos y lagos; comúnmente a la plancha, al limón o ahumada.</figcaption>
+        </figure>
+
+        <figure>
+          <img class="responsive" src="https://2.bp.blogspot.com/-4_ob91Bx9Gg/TgfdC0VrW3I/AAAAAAAAAAU/KYYvQYZbIOM/s1600/mariscos_frescos_norisco.jpg" alt="Mariscos">
+          <figcaption class="small"><b>Mariscos y platos de costa</b><br>Merluza, calamares y langostinos: preparados frescos en la costa atlántica.</figcaption>
+        </figure>
+
+        <figure>
+          <img class="responsive" src="https://magiaenelcamino.com.ar/wp-content/2018/04/IMG_8328.jpg" alt="Té galés y tortas">
+          <figcaption class="small"><b>Té galés y tortas caseras</b><br>Tradición galesa presente en Gaiman: té negro con tortas y mermeladas caseras.</figcaption>
+        </figure>
+
+        <figure>
+          <img class="responsive" src="https://static.bainet.es/clip/bde11ddb-d6d9-4d2a-902d-98c4fbcd95ed_source-aspect-ratio_default_0.jpg" alt="Dulces artesanales">
+          <figcaption class="small"><b>Dulces artesanales</b><br>Mermeladas, conservas y postres con frutos del bosque y dulce de leche.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="card" id="datos">
+      <h2>Datos técnicos, clima y recomendaciones</h2>
+      <div class="grid-3">
+        <div>
+          <h3>Datos rápidos</h3>
+          <ul>
+            <li>Superficie: 224.686 km²</li>
+            <li>Población (Censo 2022): ~592.621</li>
+            <li>Capital: Rawson</li>
+            <li>Ciudades principales: Comodoro Rivadavia, Trelew, Puerto Madryn, Esquel, Gaiman</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Clima</h3>
+          <p>La costa: clima templado, ventoso; la meseta: árida; la cordillera: clima frío, con nevadas. Recomendación: usar capas y protección contra el viento.</p>
+        </div>
+        <div>
+          <h3>Recomendaciones prácticas</h3>
+          <ul>
+            <li>Reservá alojamiento y excursiones en temporada alta.</li>
+            <li>Contratá guías locales certificados para actividades con fauna.</li>
+            <li>Llevá efectivo para comercios pequeños en zonas rurales.</li>
+            <li>Respetá las señales y normativas en áreas protegidas.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="contacto">
+      <h2>Recursos y contacto</h2>
+      <p>Enlaces útiles y recomendaciones de organismos oficiales y operadores turísticos locales para obtener horarios, reservas y novedades.</p>
+      <ul>
+        <li><b>Gobierno de la Provincia de Chubut</b> —https://chubut.gob.ar .</li>
+        <li><b>Oficinas de turismo municipales</b> — https://chubutpatagonia.gob.ar/organiza-tu-viaje/directorio/alojamientos/.</li>
+        <li><b>Operadores de turismo responsable</b> —https://chubutpatagonia.gob.ar/experiencia/turista-responsable/.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>2025 - Provincia del Chubut | Sitio informativo 
+      creado por Brizuela, Espíndola, Melnick, Espíndola Brandon.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Descubrí Chubut — Guía Completa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--green1:#0b8a52;--green2:#66c28a;--card:#ffffff;--muted:#2e4f46}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Poppins',system-ui,Arial;background:linear-gradient(180deg,var(--green2) 0%, #e8fbef 40%, #ffffff 100%);color:var(--muted);-webkit-font-smoothing:antialiased}
+    nav{position:sticky;top:0;background:rgba(3,46,38,0.95);z-index:120;display:flex;gap:12px;justify-content:center;padding:10px 12px}
+    nav a{color:#fff;text-decoration:none;padding:8px 12px;border-radius:10px;font-weight:600}
+    nav a:hover{background:rgba(255,255,255,0.06)}
+    header{padding:70px 20px;text-align:center;background-image:linear-gradient(180deg,rgba(5,60,40,0.45),rgba(5,60,40,0.12)),url('https://upload.wikimedia.org/wikipedia/commons/f/f3/Peninsula_Valdes_Aerea.jpg');background-size:cover;background-position:center;color:white}
+    header h1{font-family:'Merriweather',serif;font-size:3rem;margin-bottom:6px}
+    header p{max-width:900px;margin:0 auto;font-size:1.05rem}
+    .container{max-width:1200px;margin:34px auto;padding:0 18px}
+    .card{background:var(--card);padding:26px;border-radius:14px;box-shadow:0 12px 30px rgba(3,36,30,0.08);margin-bottom:26px}
+    h2{font-family:'Merriweather',serif;color:var(--green1);margin-top:0}
+    h3{color:var(--green1)}
+    .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+    .two-col{display:grid;grid-template-columns:2fr 1fr;gap:18px}
+    .galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+    img.responsive{width:100%;height:auto;border-radius:12px;display:block}
+    .mapa{width:100%;height:480px;border-radius:12px;border:0;overflow:hidden}
+    ul{padding-left:18px}
+    blockquote{border-left:4px solid var(--green1);padding-left:12px;color:#254b40;margin:12px 0}
+    .badge{display:inline-block;padding:6px 10px;background:linear-gradient(90deg,var(--green1),#2fa97a);color:white;border-radius:999px;font-weight:700}
+    footer{background:linear-gradient(90deg,#0b6b49,#064f37);color:white;text-align:center;padding:22px;margin-top:30px;border-top-left-radius:8px;border-top-right-radius:8px}
+    .food-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+    .small{font-size:0.95rem;color:#4f6b63}
+    @media(max-width:880px){.two-col{grid-template-columns:1fr}.mapa{height:320px}}
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#mapa">Mapa</a>
+    <a href="#fauna">Fauna</a>
+    <a href="#turismo">Turismo</a>
+    <a href="#cultura">Cultura</a>
+    <a href="#gastronomia">Gastronomía</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <header id="inicio">
+    <h1>Provincia del Chubut</h1>
+    <p class="small">Guía visual y detallada — mapas interactivos, fotos reales, gastronomía, cultura y todo lo necesario para conocer la joya patagónica.</p>
+  </header>
+
+  <main class="container">
+
+    <section class="card" id="mapa">
+      <h2>Mapa interactivo</h2>
+      <p>Podés mover y hacer zoom en el mapa para ubicar ciudades clave: Rawson, Comodoro Rivadavia, Trelew, Puerto Madryn, Esquel y zonas naturales como Península Valdés y Los Alerces.</p>
+      <iframe class="mapa" src="https://www.openstreetmap.org/export/embed.html?bbox=-71.5%2C-46.7%2C-64.5%2C-41.9&amp;layer=mapnik" title="Mapa de Chubut"></iframe>
+      <p class="small">Abrí en OpenStreetMap para capas y rutas. Sugerencia: alterná entre vista satelital y mapa para planificar rutas.</p>
+    </section>
+
+    <section class="card">
+      <h2>Galería de lugares y paisajes (5 imágenes)</h2>
+      <p>Imágenes reales representativas de Chubut: naturaleza, litoral y cordillera.</p>
+      <div class="galeria">
+        <figure>
+          <img class="responsive" src="https://statics.guiaturista.com.ar/2023/02/ccf63498942bd15d55c3b3d366cc4771.jpg" alt="Ballena franca austral - Puerto Pirámides">
+          <figcaption class="small">Ballena franca austral - Puerto Pirámides (Península Valdés)</figcaption>
+        </figure>
+
+        <figure>
+          <img class="responsive" src="https://www.patagonia-argentina.com/wp-content/uploads/2019/02/tombo-12-1920x1080.jpg" alt="Pingüinos - Punta Tombo">
+          <figcaption class="small">Pingüinos de Magallanes - Punta Tombo</figcaption>
+        </figure>
+
+        <figure>
+          <img class="responsive" src="https://riosdelplaneta.com/wp-content/uploads/2020/01/Lago-Puelo-1.jpg" alt="Lago Puelo">
+          <figcaption class="small">Lago Puelo - zona andina</figcaption>
+        </figure>
+
+        <figure>
+          <img class="responsive" src="https://www.turismochubut.com/wp-content/uploads/2025/05/Parque-Nacional-Los-Alerces-Chubut-5.jpeg" alt="Los Alerces">
+          <figcaption class="small">Parque Nacional Los Alerces - bosques milenarios</figcaption>
+        </figure>
+
+        <figure>
+          <img class="responsive" src="https://cdn.elpopular.mx/notas/opinion/2021/05/20/un-clasico-cordero-patagonico/acd1998c77efac0a8f31423371c93f6d.jpg" alt="Cordero patagónico">
+          <figcaption class="small">Cordero patagónico al asador - gastronomía típica</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="card" id="gastronomia">
+      <h2>Gastronomía — fotos y platos típicos</h2>
+      <p>A continuación encontrarás imágenes reales y descripciones de las comidas más representativas de Chubut.</p>
+
+      <div class="food-grid">
+        <figure>
+          <img class="responsive" src="https://miviaje.com/wp-content/uploads/2019/03/asado-dordero.jpg" alt="Cordero patagónico">
+          <figcaption class="small"><b>Cordero patagónico al asador</b><br>Asado lentamente sobre leña, sabor único por la crianza en la estepa.</figcaption>
+        </figure>
+
+        <figure>
+          <img class="responsive" src="https://www.barilochense.com/suplementos/gourmet/fotos/66488.jpg" alt="Trucha patagónica">
+          <figcaption class="small"><b>Trucha patagónica</b><br>Pescada en ríos y lagos; comúnmente a la plancha, al limón o ahumada.</figcaption>
+        </figure>
+
+        <figure>
+          <img class="responsive" src="https://2.bp.blogspot.com/-4_ob91Bx9Gg/TgfdC0VrW3I/AAAAAAAAAAU/KYYvQYZbIOM/s1600/mariscos_frescos_norisco.jpg" alt="Mariscos">
+          <figcaption class="small"><b>Mariscos y platos de costa</b><br>Merluza, calamares y langostinos: preparados frescos en la costa atlántica.</figcaption>
+        </figure>
+
+        <figure>
+          <img class="responsive" src="https://magiaenelcamino.com.ar/wp-content/2018/04/IMG_8328.jpg" alt="Té galés y tortas">
+          <figcaption class="small"><b>Té galés y tortas caseras</b><br>Tradición galesa presente en Gaiman: té negro con tortas y mermeladas caseras.</figcaption>
+        </figure>
+
+        <figure>
+          <img class="responsive" src="https://static.bainet.es/clip/bde11ddb-d6d9-4d2a-902d-98c4fbcd95ed_source-aspect-ratio_default_0.jpg" alt="Dulces artesanales">
+          <figcaption class="small"><b>Dulces artesanales</b><br>Mermeladas, conservas y postres con frutos del bosque y dulce de leche.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+  <footer>
+    <p>2025 - Provincia del Chubut | Sitio informativo creado por Brizuela, Espíndola, Melnick, Espíndola Brandon.</p>
+  </footer>
+</body>
+</html>
